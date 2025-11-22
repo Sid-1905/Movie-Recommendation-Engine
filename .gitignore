@@ -1,0 +1,6 @@
+/test_file.ipynb
+*.pkl
+*.csv
+/models
+
+__pycache__/
